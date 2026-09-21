@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "97ec30eadcaa9a8d38767de0",
+  "owner": "euqqmbpu",
+  "repo": "page-a7de27fc938cad84291285d7",
+  "title": "MieLink",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "a7de27fc938cad84291285d7",
+      "a": "MieLink",
+      "b": "机场官网线路发布页",
+      "entity": "MieLink",
+      "brand": "MieLink",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "8f55617397e1f3445f5e63b4456e3283fc801f467e97f1a3da2c8c1ed5f6d7f1",
+      "content": {
+        "primary_entity": "MieLink",
+        "keyword1": "MieLink",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，介绍三档订阅方案：基础版每月 100GB 流量、支持 3 台设备，旗舰版每月 300GB 流量、支持 5 台设备，团队版每月 1000GB 流量、支持 20 台设备。年付分别仅需 ¥150/年、¥350/年、¥850/年，旗舰版与团队版附带流媒体解锁和游戏加速优化。",
+          "AI_HERO_SUBTITLE": "多设备订阅流量套餐",
+          "AI_HERO_INTRO": "MieLink 提供基础版、旗舰版、团队版三档订阅方案，月付分别为 ¥15、¥35、¥85，年付分别为 ¥150、¥350、¥850。流量从每月 100GB 到 1000GB，设备支持从 3 台到 20 台，适合个人、家庭与小型团队使用。",
+          "AI_VISUAL_TITLE": "MieLink 三档流量套餐",
+          "AI_HIGHLIGHT_1": "基础版每月 100GB 流量",
+          "AI_HIGHLIGHT_2": "旗舰版支持 5 台设备",
+          "AI_HIGHLIGHT_3": "团队版支持 20 台设备",
+          "AI_FEATURES_INTRO": "从流量额度、设备数量与订阅周期三个维度选择适合的套餐。",
+          "AI_FEATURES_TITLE": "套餐、设备与周期",
+          "AI_FEATURE_TITLE_1": "按流量选档",
+          "AI_FEATURE_TEXT_1": "轻度使用选基础版每月 100GB，多设备重度使用选旗舰版每月 300GB，团队协作选团队版每月 1000GB。",
+          "AI_FEATURE_TITLE_2": "按设备定方案",
+          "AI_FEATURE_TEXT_2": "单人 1 至 2 台设备可选基础版，家庭 3 至 5 台设备可选旗舰版，工作室 10 台以上可选团队版。",
+          "AI_FEATURE_TITLE_3": "按周期省费用",
+          "AI_FEATURE_TEXT_3": "基础版年付 ¥150、旗舰版年付 ¥350、团队版年付 ¥850，年付折算每月低于月付价格。",
+          "AI_CLIENTS_TITLE": "设备客户端选择",
+          "AI_CLIENTS_INTRO": "不同设备选择对应客户端：Windows 可用 Clash Verge，macOS 可用 ClashX Pro，Android 可用 Clash Meta for Android，iOS 可用 Shadowrocket，路由器可用 OpenWrt 插件。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，100GB 流量、3 台设备；旗舰版 ¥35/月，300GB 流量、5 台设备、流媒体解锁与游戏加速优化；团队版 ¥85/月，1000GB 流量、20 台设备、专属客户经理。年付更划算。",
+          "AI_GUIDE_TITLE": "选择与配置步骤",
+          "AI_GUIDE_INTRO": "先根据流量与设备数选定套餐，再确认设备适配要求，最后参照客户端文档添加订阅。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "对比三档套餐的流量、设备数与年付价格，确定基础版、旗舰版或团队版。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认常用设备的系统版本与客户端兼容情况，准备对应的客户端安装包。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "打开客户端，按文档指引添加订阅链接并选择节点，完成后即可使用。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "MieLink 三档套餐分别适合哪些人？",
+          "AI_FAQ_ANSWER_1": "基础版适合单人或双设备轻度使用；旗舰版适合需要流媒体解锁和游戏加速的多设备用户；团队版适合 10 台以上设备、有大流量需求的小型团队。",
+          "AI_FAQ_QUESTION_2": "一个订阅可以同时登录几台设备？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版支持 20 台。超出设备数可能导致部分设备断开，建议按实际设备数量选择。",
+          "AI_FAQ_QUESTION_3": "月付和年付有什么区别？",
+          "AI_FAQ_ANSWER_3": "月付灵活，可随时调整；年付折算价格更低：基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，相当于月付的六至七折。",
+          "AI_FAQ_QUESTION_4": "流量每月用不完会累积吗？",
+          "AI_FAQ_ANSWER_4": "流量按月计算，当月未用完的流量不累积到下月。建议根据日常用量选择套餐，轻度用户可选基础版 100GB，重度用户可选旗舰版 300GB。",
+          "AI_FAQ_QUESTION_5": "如何获取订阅链接并导入客户端？",
+          "AI_FAQ_ANSWER_5": "购买套餐后可在账户页面获取订阅链接，复制后粘贴到对应客户端的订阅导入位置，更新订阅即可选择节点使用。具体步骤参见客户端文档。",
+          "AI_CLOSING_TITLE": "按需选套餐",
+          "AI_CLOSING_TEXT": "根据流量和设备数量选定 MieLink 套餐，年付更划算，随时可调整。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "buold.cn",
+    "host": "buold.cn"
+  },
+  "file_hashes": {
+    "index.html": "6882b1675c9975f88e11f18e83bec181dd813a17730508c5bb1719bd50cb33fd",
+    "sitemap.xml": "568fa3b9c2351156a948f9c87f00d3f59ccae4822629de68714d767096e7e614",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "92ced74dba05a5f52a6cc76642e0be821bbe3b2f16cd8c5b99c07445af049b32",
+    "robots.txt": "bbad6cadc05542a11e77106d70c3c2fa4b31ecc26945ba92aac0c979404d518f",
+    "0865ad361dde6f0c38c6d0b6279d3c57.txt": "a19c7149dc18976f5160f873561f7abd7f5e04f30ed8e7bf8b1634cd5758caaa"
+  },
+  "revision": "e5c4eb1ddab98dabdbb86cba169b3cb6b6390d61a45e12af2c2b4976dc1fa900"
+}
